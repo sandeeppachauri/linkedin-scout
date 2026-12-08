@@ -1,0 +1,20 @@
+# personal data - never commit
+config.json
+my-config.json
+*.docx
+*.db
+browser-profile/
+runs/
+job_runs/
+searches/
+scout-data/
+debug*.html
+debug*.png
+results.*
+*.bak*
+# python
+.venv/
+__pycache__/
+*.pyc
+*.plugin
+.DS_Store

@@ -1,0 +1,72 @@
+{
+  "_readme": "linkedin-scout config. Copy to ~/.linkedin-scout/config.json (or run: job_hunt.py init) and edit.",
+  "queries": [
+    "\"Integration Architect\" hiring",
+    "\"Solution Architect\" hiring",
+    "\"Data Engineer\" #hiring"
+  ],
+  "window_hours": 24,
+  "min_score": 3,
+  "max_posts_per_query": 40,
+  "max_scrolls": 8,
+  "min_experience_years": 0,
+  "drop_unstated_experience": false,
+  "resume": "~/path/to/your_resume.docx",
+  "candidate": {
+    "name": "Your Name",
+    "email": "you@example.com"
+  },
+  "pitch": "One or two sentences about you, used in every draft reply.",
+  "reply_template": "Hi {first_name},\n\nI came across your post about the {role}. {pitch}\n\nMy closest overlap with your requirement: {skills}.\n\nI'd be glad to share my resume and discuss. You can reach me at {email}.\n\nRegards,\n{name}",
+  "throttle": {
+    "page_pause": [
+      1.5,
+      3.5
+    ],
+    "query_pause": [
+      6,
+      12
+    ],
+    "max_queries_per_run": 25
+  },
+  "paths": {
+    "data_dir": "",
+    "browser_profile": "",
+    "output_dir": ""
+  },
+  "filters": {
+    "exclude_contract": false,
+    "contract_terms": [
+      "contract",
+      "contractor",
+      "C2C",
+      "corp to corp",
+      "C2H",
+      "contract to hire",
+      "W2",
+      "1099",
+      "freelance",
+      "\\d+\\+?\\s*months?",
+      "duration"
+    ],
+    "fulltime_terms": [
+      "full[- ]time",
+      "permanent",
+      "direct hire",
+      "FTE"
+    ],
+    "remote_terms": [
+      "remote",
+      "work from home",
+      "WFH",
+      "anywhere"
+    ],
+    "allowed_locations": [],
+    "blocked_locations": [],
+    "other_known_locations": [],
+    "require_allowed_location": false
+  },
+  "skills": [],
+  "_skills_help": "Optional. Empty = built-in Oracle/integration skill list. To track your own: [{\"label\": \"Snowflake\", \"regex\": \"(?i)snowflake\", \"core\": true}]. Only skills found in your resume are scored.",
+  "titles": []
+}

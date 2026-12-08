@@ -1,0 +1,7 @@
+{
+  "name": "linkedin-scout",
+  "version": "0.1.0",
+  "description": "Search LinkedIn posts by text and time window, and find hiring posts that match your resume, with draft replies (never sent). Fully config-driven.",
+  "author": { "name": "Sandeep Pachauri" },
+  "keywords": ["linkedin", "job-search", "playwright", "scraper"]
+}
